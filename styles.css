@@ -16,3 +16,7 @@
 
 /* Hero stability: avoid text reflow and entrance movement at the top of the page. */
 .hero-copy.reveal,.hero-visual.reveal{opacity:1;transform:none;transition:none}.hero h2 .typed{display:inline-block;white-space:nowrap;min-width:15ch}.page-glow{transform:none;animation:none;will-change:auto}
+
+/* Stabilize the hero: prevent first-screen reveal movement and blinking cursor. */
+.hero-copy.reveal,.hero-visual.reveal{opacity:1;transform:none;transition:none}
+.hero .cursor{display:none}
